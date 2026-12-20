@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="38" viewBox="0 0 860 38" role="img" aria-label="03 Selected Works">
+  <defs>
+    <style>
+      .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', 'Baskerville', 'Georgia', 'Songti SC', 'STSong', 'Noto Serif SC', serif; }
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Cascadia Code', ui-monospace, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <text x="0" y="25" class="serif" font-size="15" font-style="italic" fill="#c9b48a">03</text>
+  <text x="24" y="25" class="serif" font-size="15" fill="#6e7681">/</text>
+  <text x="38" y="26" class="serif" font-size="21" font-weight="400" fill="#e6edf3" letter-spacing="0.6">Selected Works</text>
+  <line x1="210" y1="20" x2="787" y2="20" stroke="#262c36" stroke-width="1" />
+  <text x="860" y="23.5" text-anchor="end" class="mono" font-size="9.5" fill="#6e7681" letter-spacing="2.2">ARCHIVE</text>
+</svg>
